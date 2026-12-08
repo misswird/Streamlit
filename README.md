@@ -20,7 +20,7 @@ A simple Streamlit app template for you to modify!
 
 3. ## 2 Methods for Keeping a Process Alive
 
- ## 1、 Fork下方项目，输入自己的项目地址进去，然后运行GitHub actions就可以保活了，项目地址是下方摩斯电码，自己解。
+ ## 1、 Fork下方项目，输入自己的项目地址进去，然后运行GitHub actions就可以保活。
   
   .... - - .--. ... ---... -..-. -..-. --. .. - .... ..- -... .-.-.- -.-. --- -- -..-. --- -. .-.. -.-- -. --- ----. ----. ----. -..-. ... - .-. . .- -- .-.. .. - .-.-.- .. ---
   
